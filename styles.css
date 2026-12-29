@@ -148,6 +148,27 @@ nav[data-lang-switch] button:hover:not([aria-pressed="true"]) {
   padding: 0 20px;
 }
 
+.hero-portrait {
+  width: clamp(136px, 16cqw, 168px);
+  margin: 0 auto clamp(16px, 2cqw, 24px);
+  padding: 7px;
+  background: var(--vanilla-cream);
+  border: 2px solid var(--strawberry-pink);
+  border-radius: 26px;
+  box-shadow: 0 12px 28px rgba(201, 77, 85, 0.16), 0 0 0 5px rgba(245, 220, 224, 0.7);
+  transform: rotate(-1.5deg);
+}
+
+.hero-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 238 / 343;
+  object-fit: cover;
+  object-position: 50% 15%;
+  border-radius: 20px;
+}
+
 .eyebrow {
   margin: 0 0 clamp(12px, 1.8cqw, 22px);
   font-size: clamp(11px, 1.55cqw, 17px);
