@@ -10,8 +10,8 @@ window.PARTY_CONFIG = {
   venue: {
     nameEn: "Đà Nẵng, Vietnam",
     nameVi: "Đà Nẵng, Việt Nam",
-    addressEn: "Exact address & map sent privately after you RSVP.",
-    addressVi: "Địa chỉ cụ thể và bản đồ sẽ được gửi riêng sau khi bạn xác nhận tham dự.",
+    addressEn: "Exact address & Google Maps link appear right after you submit your RSVP.",
+    addressVi: "Địa chỉ cụ thể và link Google Maps sẽ hiện ngay sau khi bạn gửi xác nhận.",
     noteEn: "Cozy coffee & tea celebration · Invite-only",
     noteVi: "Không gian cà phê & trà ấm cúng · Dành riêng cho khách mời"
   },

@@ -22,7 +22,7 @@
       hostContactLabel: "Questions",
       rsvpHeading: "Will You Join Us?",
       rsvpSubheading: "Let us know your name, whether you can make it, and how many adults and children are joining — it takes less than 30 seconds.",
-      rsvpPrivacyNote: "No email required · Exact venue address will be sent privately after you RSVP.",
+      rsvpPrivacyNote: "No email required · Exact venue address & Google Maps link appear right after you submit.",
       rsvpFormBtn: "RSVP on Google Form →",
       rsvpPendingNote: "Google Form link will be connected before invites go out.",
       footerNote: "Made with love for Dâu Tây’s first birthday · January 16, 2027",
@@ -51,7 +51,7 @@
       hostContactLabel: "Liên hệ",
       rsvpHeading: "Bạn Đến Chung Vui Nhé!",
       rsvpSubheading: "Cho ba mẹ biết tên của bạn, bạn có đến được không, cùng số người lớn và trẻ em tham dự — chỉ mất chưa đầy 30 giây.",
-      rsvpPrivacyNote: "Không cần nhập email · Địa chỉ cụ thể sẽ được gửi riêng sau khi bạn xác nhận tham dự.",
+      rsvpPrivacyNote: "Không cần nhập email · Địa chỉ cụ thể và link Google Maps sẽ hiện ngay sau khi bạn gửi xác nhận.",
       rsvpFormBtn: "Xác nhận qua Google Form →",
       rsvpPendingNote: "Link Google Form sẽ được gắn trước khi gửi thiệp mời.",
       footerNote: "Làm bằng cả yêu thương cho tiệc thôi nôi bé Dâu Tây · 16/01/2027",
@@ -458,8 +458,8 @@
     var childName = config.childName || "Dâu Tây";
     var summary = currentLang === "vi" ? "Tiệc thôi nôi bé " + childName : childName + "'s First Birthday";
     var desc = currentLang === "vi"
-      ? "Mời bạn đến chung vui tiệc mừng thôi nôi bé " + childName + "! Địa chỉ cụ thể sẽ được gửi riêng sau khi xác nhận tham dự."
-      : "Come celebrate " + childName + "'s very first birthday! Exact venue address will be sent privately after RSVP.";
+      ? "Mời bạn đến chung vui tiệc mừng thôi nôi bé " + childName + "! Địa chỉ cụ thể và link Google Maps hiện ngay sau khi gửi phiếu xác nhận."
+      : "Come celebrate " + childName + "'s very first birthday! Exact venue address & Google Maps link appear right after submitting the RSVP form.";
     var loc = pickLocalized(venueCfg, "nameEn", "nameVi");
 
     var lines = [
