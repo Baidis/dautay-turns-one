@@ -164,8 +164,9 @@ nav[data-lang-switch] button:hover:not([aria-pressed="true"]) {
   width: 100%;
   height: auto;
   aspect-ratio: 238 / 343;
-  object-fit: cover;
-  object-position: 50% 15%;
+  object-fit: contain;
+  object-position: bottom center;
+  background: radial-gradient(circle at 50% 40%, #FFF3E5 30%, #F5DCE0 100%);
   border-radius: 20px;
 }
 
