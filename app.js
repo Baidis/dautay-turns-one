@@ -18,7 +18,6 @@
       whereTitle: "Where",
       goodToKnowTitle: "Good to Know",
       dressCodeLabel: "Dress code",
-      giftNoteLabel: "Gifts",
       hostContactLabel: "Questions",
       rsvpHeading: "Will You Join Us?",
       rsvpSubheading: "Let us know your name, whether you can make it, and how many adults and children are joining — it takes less than 30 seconds.",
@@ -47,7 +46,6 @@
       whereTitle: "Địa Điểm",
       goodToKnowTitle: "Lưu Ý Nhỏ",
       dressCodeLabel: "Trang phục",
-      giftNoteLabel: "Quà tặng",
       hostContactLabel: "Liên hệ",
       rsvpHeading: "Bạn Đến Chung Vui Nhé!",
       rsvpSubheading: "Cho ba mẹ biết tên của bạn, bạn có đến được không, cùng số người lớn và trẻ em tham dự — chỉ mất chưa đầy 30 giây.",
@@ -320,9 +318,6 @@
 
     var dressEl = $("#detail-dress-code");
     if (dressEl) dressEl.textContent = pickLocalized(detailsCfg, "dressCodeEn", "dressCodeVi");
-
-    var giftEl = $("#detail-gift-note");
-    if (giftEl) giftEl.textContent = pickLocalized(detailsCfg, "giftNoteEn", "giftNoteVi");
 
     var contactEl = $("#detail-host-contact");
     if (contactEl) contactEl.textContent = pickLocalized(detailsCfg, "hostContactEn", "hostContactVi");

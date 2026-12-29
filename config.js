@@ -26,8 +26,6 @@ window.PARTY_CONFIG = {
   details: {
     dressCodeEn: "A touch of strawberry pink, cream, sage, or berry red is warmly welcome (optional!)",
     dressCodeVi: "Khuyến khích diện tông hồng dâu, kem, xanh lá nhạt hoặc đỏ dâu thật xinh (không bắt buộc!)",
-    giftNoteEn: "Your love and presence are the sweetest gift for Dâu Tây.",
-    giftNoteVi: "Sự hiện diện và lời chúc yêu thương là món quà tuyệt nhất cho Dâu Tây.",
     hostContactEn: "Questions? Reply to Mom or Dad's invite message anytime.",
     hostContactVi: "Cần thêm thông tin? Cứ nhắn trực tiếp cho ba mẹ Dâu Tây nhé."
   }
