@@ -322,12 +322,14 @@
     var contactEl = $("#detail-host-contact");
     if (contactEl) contactEl.textContent = pickLocalized(detailsCfg, "hostContactEn", "hostContactVi");
 
-    var deadlineEl = $("#detail-rsvp-deadline");
-    if (deadlineEl) {
-      var deadline = pickLocalized(rsvpCfg, "deadlineEn", "deadlineVi");
-      deadlineEl.textContent = deadline;
-      deadlineEl.hidden = !deadline;
-    }
+    var deadline = pickLocalized(rsvpCfg, "deadlineEn", "deadlineVi");
+    ["#detail-rsvp-deadline", "#rsvp-deadline"].forEach(function (sel) {
+      var el = $(sel);
+      if (el) {
+        el.textContent = deadline;
+        el.hidden = !deadline;
+      }
+    });
   }
 
   function configureGoogleForm() {

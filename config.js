@@ -20,8 +20,8 @@ window.PARTY_CONFIG = {
     googleFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSeHimIFSCEWIV65Uk8A2aI6sxwzglRJxYu1LE_Zn4r4XeR9ig/viewform",
     // Optional: set true to also embed the Google Form right inside the page
     embedForm: false,
-    deadlineEn: "",
-    deadlineVi: ""
+    deadlineEn: "Please RSVP by Saturday, January 9, 2027",
+    deadlineVi: "Vui lòng xác nhận trước Thứ Bảy, ngày 9 tháng 1 năm 2027"
   },
   details: {
     dressCodeEn: "A touch of strawberry pink, cream, sage, or berry red is warmly welcome (optional!)",
